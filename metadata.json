@@ -1,0 +1,6 @@
+{
+  "name": "InAmigos Foundation",
+  "description": "Modern NGO awareness landing page for InAmigos Foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
